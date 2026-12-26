@@ -1,10 +1,5 @@
 {
   "cleanUrls": true,
-  "redirects": [
-    { "source": "/pemilik", "destination": "https://app.vaksara.id/#/pemilik", "permanent": false },
-    { "source": "/admin", "destination": "https://app.vaksara.id/#/admin/screening", "permanent": false },
-    { "source": "/app", "destination": "https://app.vaksara.id/", "permanent": false }
-  ],
   "headers": [
     { "source": "/(foto|brand)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
   ]
